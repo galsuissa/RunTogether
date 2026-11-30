@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.env
+
+# Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Large data
+ml-engine/regression/data/master_dataset.csv
+ml-engine/regression/data/train.csv
+ml-engine/regression/data/val.csv
+ml-engine/regression/data/test.csv
